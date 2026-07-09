@@ -1,0 +1,14 @@
+item_id,launcher,projectile_type,avg_specific_kinetic_energy_j_cm2,min_specific_kinetic_energy_j_cm2,max_specific_kinetic_energy_j_cm2,max_paper_penetration,exceeds_0_16_j_cm2_benchmark,penetration_risk_class,notes
+1,Toss-and-catch ball,Unknown,0.0005,,,0,No,Safe,Very low measured specific kinetic energy and no paper penetration observed
+2,Bow and arrow,Unknown,0.02,,,0,No,Safe,Low measured specific kinetic energy and no paper penetration observed
+3,Orange automatic soft-bullet launcher,Soft projectile,0.80,,,0,Yes,Outlier,High specific kinetic energy but no paper penetration observed; possible effect of soft material or impact behavior
+4,AK47 toy launcher,Water bullet,0.14,,,1,No,Marginally safe,Near the benchmark and at the paper-penetration boundary
+5,AK47 toy launcher,Frosted bullet,0.15,,,1,No,Marginally safe,Near the benchmark and at the paper-penetration boundary
+6,Glock-style toy pistol,Unknown,0.17,,,3,Yes,Not safe,Slightly above benchmark but produced three-sheet penetration
+7,Desert Eagle toy launcher,Steel bullet,0.17,,,1,Yes,Marginally safe,Slightly above benchmark but at the paper-penetration boundary
+8,Desert Eagle toy launcher,Frosted bullet,0.38,0.35,0.40,3,Yes,Dangerous,Frosted bullet showed stronger penetration than water or steel bullet in the same launcher comparison
+9,Slingshot,Unknown,0.39,,,10,Yes,Extremely dangerous,Highest observed paper penetration despite moderate specific kinetic energy compared with some launchers
+10,MPX toy launcher,Unknown,0.71,0.50,0.80,5,Yes,Extremely dangerous,High specific kinetic energy and high penetration
+11,AK74S toy launcher,Unknown,0.77,0.59,0.92,3,Yes,Extremely dangerous,High specific kinetic energy and penetration above safety boundary
+12,AR15 toy launcher,Unknown,1.25,0.94,1.46,7,Yes,Extremely dangerous,Very high specific kinetic energy and penetration
+13,Toothpick launcher,Toothpick projectile,2.08,1.67,2.55,3,Yes,Extremely dangerous,Highest specific kinetic energy but not the highest penetration; important outlier for single-metric safety assessment

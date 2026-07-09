@@ -1,0 +1,2 @@
+n_items,benchmark_j_cm2,n_exceeding_benchmark,pearson_ske_penetration,spearman_ske_penetration,linear_regression_slope,linear_regression_intercept,linear_regression_r2
+13,0.16,9,0.32130754907698234,0.5770347268065412,1.623037877311447,1.9684024771970665,0.10323854109385733
